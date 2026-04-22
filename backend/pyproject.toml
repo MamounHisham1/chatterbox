@@ -1,0 +1,18 @@
+[project]
+name = "chatterbox-tts-platform"
+version = "0.1.0"
+description = "AI-powered text-to-speech platform using Chatterbox TTS"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "python-multipart>=0.0.9",
+    "torch>=2.1.0",
+    "torchaudio>=2.1.0",
+    "chatterbox-tts>=0.1.0",
+    "numpy>=1.24.0",
+    "soundfile>=0.12.0",
+]
+
+[tool.uv]
+find-links = ["https://download.pytorch.org/whl/cpu"]
